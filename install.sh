@@ -2,7 +2,7 @@
   #!/usr/bin/env bash
   set -euo pipefail
 
-  REPO="https://github.com/YOUR_USER/nvim-config.git"
+  REPO="https://github.com/MohamedAziz-Khezami/nvim-config.git"
   NVIM_DIR="$HOME/.config/nvim"
 
   echo "==> Installing dependencies"
