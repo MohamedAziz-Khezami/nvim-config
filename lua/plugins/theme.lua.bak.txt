@@ -1,0 +1,21 @@
+return {
+  {
+    "LazyVim/LazyVim",
+    opts = {
+      colorscheme = "github_light", -- github_dark, github_dark_dimmed, github_dark_high_contrast, github_light, ...
+    },
+  },
+  {
+    "projekt0n/github-nvim-theme",
+    name = "github-theme",
+    lazy = false,
+    priority = 1000,
+    config = function()
+      require("github-theme").setup({
+        options = {
+          transparent = false,
+        },
+      })
+    end,
+  },
+}
